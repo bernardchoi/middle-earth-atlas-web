@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10191c">
+<title>가운데땅 · 제3시대 | Middle-earth Atlas</title>
+<link rel="icon" href="./tree.svg">
+<link rel="preload" as="image" href="./middle.jpg">
+<link rel="preload" as="image" href="./middle-relief.png">
+  <script type="module" crossorigin src="./assets/index-P7hXhAQ9.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-zhTkFv_Y.css">
+</head>
+<body>
+<main id="atlas">
+  <div id="stage" tabindex="0" aria-label="가운데땅 지도. 방향키로 이동하고 더하기와 빼기 키로 확대하거나 축소합니다.">
+    <canvas id="land"></canvas>
+    <svg id="trail" aria-hidden="true"><path/><path/></svg>
+    <div id="haze"></div>
+    <div id="markers"></div>
+    <button id="storyPin" hidden></button>
+  </div>
+  <header>
+    <button class="brand" id="brand" aria-label="가운데땅 처음 시점">
+      <img src="./tree.svg" alt=""><span>가운데땅<small>MIDDLE-EARTH</small></span>
+    </button>
+    <nav id="ages" aria-label="시대 선택"></nav>
+    <div class="tools">
+      <button id="searchToggle" aria-label="장소 검색" aria-expanded="false"></button>
+      <button class="round" id="sound" aria-label="배경음 켜기" aria-pressed="false"></button>
+      <button class="round" id="help" aria-label="조작 방법"></button>
+    </div>
+  </header>
+  <div id="rose"><button id="north" aria-label="북쪽으로 정렬"></button><div id="scale"></div></div>
+  <div id="controls">
+    <button id="layers" aria-label="지도 레이어" aria-expanded="false"></button>
+    <button id="tilt" aria-label="평면 지도로 전환">2D</button>
+    <div class="pair"><button id="closer" aria-label="확대"></button><button id="farther" aria-label="축소"></button></div>
+    <button id="home" aria-label="처음 시점"></button>
+    <button id="full" aria-label="전체 화면"></button>
+  </div>
+  <button id="legend" aria-expanded="false" aria-label="왕국 영토 범례"></button>
+  <button id="walkToggle" title="직접 걸어서 탐험하기"></button>
+  <button id="replays" title="지도에서 사건과 전투 보기"></button>
+  <section id="kingdom" class="panel" aria-live="polite" hidden></section>
+  <div id="dock">
+    <section id="timeline" aria-label="시대별 영토 변화"></section>
+    <div id="bottom"></div>
+  </div>
+  <section id="popup" class="panel" hidden></section>
+  <section id="info" class="panel" aria-live="polite" hidden></section>
+  <div role="status" id="status" hidden></div>
+  <section id="walkHud" hidden aria-label="도보 탐험"></section>
+  <dialog id="travellers" aria-labelledby="travellerTitle"></dialog>
+  <section id="theater" aria-label="사건 재현" hidden></section>
+  <dialog id="sceneList" aria-labelledby="sceneListTitle"></dialog>
+  <div id="loader"><img src="./tree.svg" alt=""><div>가운데땅</div><small>MIDDLE-EARTH</small><i></i></div>
+</main>
+</body>
+</html>
