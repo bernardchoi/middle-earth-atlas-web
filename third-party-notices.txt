@@ -425,3 +425,9 @@ For files under tasks/cc/text/language_detector/custom_ops/utils/utf/
  * REPRESENTATION OR WARRANTY OF ANY KIND CONCERNING THE MERCHANTABILITY
  * OF THIS SOFTWARE OR ITS FITNESS FOR ANY PARTICULAR PURPOSE.
  */
+
+Terrain textures by Amal Kumar, via Poly Haven (CC0 1.0)
+Marble Cliff 05 (colour, OpenGL normals) https://polyhaven.com/a/marble_cliff_05
+Rocky Terrain 02 (colour, OpenGL normals) https://polyhaven.com/a/rocky_terrain_02
+Sparse Grass (colour) https://polyhaven.com/a/sparse_grass
+https://polyhaven.com/license
