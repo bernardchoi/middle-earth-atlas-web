@@ -190,6 +190,31 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
+Traveller greeting adapted from Neko Animator's Greeting clip
+https://github.com/neko-legends/neko-animator/blob/2bce3323fcafb0ef260ae5345f31aaee27e0be5a/public/characters/ninja.json
+
+MIT License
+
+Copyright (c) 2026 Neko Legends
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 Carnegie Mellon University Graphics Lab Motion Capture Database
 
 The data used in this project was obtained from mocap.cs.cmu.edu.
@@ -433,3 +458,9 @@ Marble Cliff 05 (colour, OpenGL normals) https://polyhaven.com/a/marble_cliff_05
 Rocky Terrain 02 (colour, OpenGL normals) https://polyhaven.com/a/rocky_terrain_02
 Sparse Grass (colour) https://polyhaven.com/a/sparse_grass
 https://polyhaven.com/license
+
+Atlas terrain lighting incorporates Quixel Megascans under the Fab Standard License.
+Mossy Forest Floor https://www.fab.com/listings/31b154e8-dea5-49c8-9b29-6362fe1a4a8d
+Icelandic Rock https://www.fab.com/listings/ccc88ee9-a44a-4cc2-b774-8fa169d7be47
+Use only as part of this project. Do not extract or redistribute the assets separately.
+https://www.fab.com/eula
