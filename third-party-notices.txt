@@ -206,6 +206,8 @@ MediaPipe canonical_face_model.obj • Copyright The MediaPipe Authors.
 https://github.com/google-ai-edge/mediapipe/blob/v0.10.21/mediapipe/modules/face_geometry/data/canonical_face_model.obj
 Modified for the atlas with fitted facial proportions, eyelid and mouth
 openings, a new cranium, subdivision, sculpted details and rig weights.
+The walking travellers use a separate neutral derivative with quantized
+landmarks, open eye and lip rims and procedurally sculpted facial features.
 
 Apache License
                            Version 2.0, January 2004
