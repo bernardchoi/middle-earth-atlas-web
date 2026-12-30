@@ -190,7 +190,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-Traveller greeting adapted from Neko Animator's Greeting clip
+Traveller greeting and replay performances adapted from Neko Animator's Greeting and Slash clips
 https://github.com/neko-legends/neko-animator/blob/2bce3323fcafb0ef260ae5345f31aaee27e0be5a/public/characters/ninja.json
 
 MIT License
